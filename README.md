@@ -30,6 +30,10 @@ Sete fichas, uma para cada padrão conhecido. Todas seguem a mesma ordem:
 | 8 | Verificação de conta genuína (Wormhole) | *em preparação* |
 | 9 | Bundler ERC-4337 | *em preparação* |
 
+## Testes Foundry
+
+Os patches dos módulos 2 a 7 têm testes automatizados na pasta [foundry/](foundry/). Veja o [README dessa pasta](foundry/README.md) para instalar e rodar (`forge test`). São 12 testes; todos precisam passar.
+
 ## Licença
 
 - Textos (descrições e explicações): [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.pt) — compartilhe e adapte com crédito a Gilvan Junior, sem uso comercial.
